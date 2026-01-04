@@ -1,2 +1,3 @@
 this is B file
 update B
+update B again
